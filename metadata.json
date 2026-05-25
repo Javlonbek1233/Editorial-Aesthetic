@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Streaming",
+  "description": "A premium dark-themed cinematic movie and series streaming website including high-fidelity slider videos, interactive theater players, hover trailers, detailed season ep catalogs, and customized user profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
